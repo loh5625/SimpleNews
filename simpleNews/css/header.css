@@ -1,0 +1,60 @@
+header {
+    width: 1536px;
+    height: 70px;
+    background-color: #181818;
+    display: flex;
+    margin: 0 auto;
+}
+
+.header-content {
+    justify-content: center;
+    width: 1090px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    margin: 0 auto;
+    align-items: center;
+    position: relative;
+}
+
+#search-input-container {
+    position: absolute;
+    background: #181818;
+    border: none;
+    border-bottom: 1px solid #888888;
+    color: #ffffff;
+    top: 80%;
+    transform: translateY(-50%);
+}
+
+.logo {
+    width: 40px;
+    height: 43px;
+    margin: 0px 30px 0px 0px;
+}
+
+.nav {
+    display: flex;
+}
+
+.Profile {
+    display: flex;
+}
+
+.Profile img {
+    margin: 0px 10px 0px 0px;
+    width: 14px;
+    height: 14px;
+    cursor: pointer;
+}
+
+a {
+    text-decoration: none;
+    color: white;
+    margin: 10px 23px 0px 0px;
+    font-size: 15px;
+}
+
+.active {
+    color: rgb(202, 194, 194);
+}

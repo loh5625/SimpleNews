@@ -1,0 +1,53 @@
+@font-face {
+    font-family: Monoserrat;
+    src: url(../fonts/Montserrat/static/Montserrat-Regular.ttf);
+    font-weight: normal;
+    font-style: normal;
+}
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: 'Monoserrat', sans-serif;
+}
+.wrap {
+    width: 1536px;
+}
+
+.last-title {
+    margin: 15px 0 0 0;
+  font-size: 20px;
+  font-weight: 800;
+  color: #111;
+}
+.last-state {
+    margin: 20px 0px 0px 0px;
+font-weight: 400;
+font-size: 13px;
+line-height: 150%;
+letter-spacing: 0%;
+}
+.last-span {
+    color: rgb(162, 160, 160);
+}
+
+.cancel {
+    background-color: white;
+    padding: 20px;
+    border: none;
+    cursor: pointer;
+}
+
+.bttn {
+    margin: 5px 0px 50px 0px;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.confirm {
+    background-color: rgb(237, 76, 76);
+    color: white;
+    border: none;
+    padding: 15px 25px 15px 25px;
+    cursor: pointer;
+}

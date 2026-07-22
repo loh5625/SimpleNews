@@ -1,0 +1,228 @@
+#news-page {
+    width: 1536px;
+    margin: 0 auto;
+    background: #f5f7fa;
+    display: flex;
+    justify-content: center;
+}
+
+#main-inners {
+    display: grid;
+    width: 1090px;
+    grid-template-columns: 150px 650px 210px;
+    gap: 30px;
+    align-items: start;
+}
+
+.statistics-container {
+    display: flex;
+    flex-direction: column;
+    margin: 270px 0px 0px 0px;
+}
+
+.stat {
+    margin-top: 20px;
+}
+
+.stat img {
+    width: 21px;
+    height: auto;
+}
+
+.grey,
+.grey1 {
+    color: rgb(162, 160, 160);
+}
+
+.grey {
+    position: absolute;
+    top: 358px;
+    left: 258px;
+}
+
+.grey1 {
+    position: absolute;
+    top: 402px;
+    left: 258px;
+}
+
+.everything {
+    margin: 25px 0px 0px 0px;
+}
+
+.info-container {
+    display: flex;
+}
+
+.tag.green {
+    background: #27AE60;
+    color: #fff;
+}
+
+.tag {
+    width: fit-content;
+    font-size: 11px;
+    font-weight: 700;
+    padding: 5px 10px;
+    border-radius: 2px;
+}
+
+.data {
+    margin: 3px 0px 0px 15px;
+    font-size: 12px;
+    color: #888888;
+}
+
+.main-header {
+    font-weight: 900;
+    font-size: 30px;
+    line-height: 120%;
+    margin: 15px 0px 20px 0px;
+}
+
+.macbook {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    display: block;
+    border-radius: 2px;
+}
+
+.full-text {
+    margin: 25px 0px 0px 0px;
+}
+
+.full-text p {
+    margin-bottom: 20px;
+    line-height: 1.6;
+}
+
+.comments-desc {
+    margin: 30px 0px 15px 0px;
+}
+
+.count {
+    color: #888888;
+    font-size: 14px;
+}
+
+hr {
+    color: #ECECEC;
+    opacity: 0.2;
+    margin-bottom: 25px;
+}
+
+.add-container {
+    display: flex;
+}
+
+.avatar {
+    width: 60px;
+    height: 60px;
+    display: block;
+}
+
+.your-comment {
+    margin: 0px 0px 0px 15px;
+}
+
+.place {
+    padding: 20px 0px 5px 10px;
+    border: none;
+    background-color: #f5f7fa;
+    border-bottom: 1px solid #888888;
+    opacity: 0.3;
+}
+
+.bttn {
+    margin: 5px 0px 0px 270px;
+}
+
+.cancel {
+    background-color: #f5f7fa;
+    padding: 20px;
+    border: none;
+    cursor: pointer;
+}
+
+.confirm {
+    background-color: rgb(237, 76, 76);
+    color: white;
+    border: none;
+    padding: 15px 25px 15px 25px;
+    cursor: pointer;
+}
+
+.added-comments-container {
+    display: flex;
+    flex-direction: column;
+    margin: 28px 0px 60px 0px;
+}
+
+.comment-container {
+    display: flex;
+    gap: 16px;
+    align-items: flex-start;
+    padding: 18px 0;
+    flex-direction: column;
+    
+}
+
+
+.user {
+    display: flex;
+    flex-direction: column;
+}
+
+.username {
+    font-weight: bold;
+    margin: 0px 0px 4px 15px;
+}
+
+.user-comment {
+    margin: 5px 0px 10px 13px;
+    font-size: 16px;
+    line-height: 150%;
+    letter-spacing: 0%;
+}
+
+.answer,
+.redact,
+.cancel2 {
+    cursor: pointer;
+    margin: 0px 0px 0px 12px;
+    color: #888888;
+}
+
+.close, .open {
+    margin: 0px 0px 7px 10px;
+    color: rgb(236, 36, 36);
+}
+
+.arrow {
+    margin: 0px 7px 0px 0px;
+    cursor: pointer;
+}
+
+.user-avatar {
+    width: 36px;
+    height: 36px;
+}
+
+.max {
+    color: rgb(249, 105, 105);
+}
+
+.subcomment-user-avatar {
+    width: 69px;
+    height: 69px;
+}
+
+.options {
+    display: flex;
+}
+
+.save-changes {
+    font-weight: bold;
+    margin: 0px 0px 13px 25px;
+}

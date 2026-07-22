@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>simpleNews</title>
+    <link rel="stylesheet" href="./css/header.css">
+    <link rel="stylesheet" href="./css/main.css">
+    <link rel="stylesheet" href="./css/common.css">
+    <link rel="stylesheet" href="./css/add.css">
+    <link rel="stylesheet" href="./css/lastnews.css">
+</head>
+
+<body>
+
+    <div class="wrap">
+        <header>
+            <div class="header-content">
+                <div class="nav">
+                    <img src="public/Group 1.png" alt="logo" class="logo">
+                    <a href="#" id="news">Новости</a>
+                    <a href="./page2.html" id="finance">Финансы</a>
+                    <a href="#" id="real estate">Недвижемость</a>
+                    <a href="#" id="sport">Спорт</a>
+                    <a href="#" id="movies">Афиша</a>
+                    <a href="#" id="shops">Магазины</a>
+                    <a href="#" id="job">Робота</a>
+                    <a href="#" id="TV">ТВ-Программа</a>
+                    <a href="#" id="mail">Почта</a>
+                    <a href="#" id="weather">Погода</a>
+                </div>
+                <div class="Profile">
+                    <input type="text" placeholder="Поиск" id="search-input-container" style="display: none;">
+                    <img src="public/magnifying-glass 1.png" alt="magnifying-glass" id="search">
+                    <img src="public/Ellipse 5.png" alt="profile">
+                    <img src="public/Group 36.png" alt="plus" id="add-page-link">
+                </div>
+            </div>
+        </header>
+
+        <main id="main-page">
+            <div class="main-inner" id="main-inner">
+                <div class="main-news-container" id="main-news-container">
+                    <div class="news-card" style="display: none;">
+                        <img src="./public/Rectangle 31.png" alt="guy" class="guy">
+
+                        <div class="info-container">
+                            <span class="tag yellow">НЕДВИЖИМОСТЬ</span>
+                            <span class="date">29 сентября 2020 в 10:58</span>
+
+                            <div class="statistic">
+                                <span class="stat">
+                                    <img src="./public/Vector (3).png" alt="heart"> 1,5 тыс
+                                </span>
+                                <span class="stat">
+                                    <img src="./public/Group.png" alt="comments"> 11,5 тыс
+                                </span>
+                            </div>
+                        </div>
+
+                        <a class="link" href="#">
+                            <h2 class="title">
+                                Требониан Галл происходил из старинного этрусского рода. В конце правления
+                                императора Деция Траяна он занимал должность легата
+                            </h2>
+                            <p class="text">
+                                Будущий император Гай Вибий Требониан Галл родился около 206 года.
+                                Эта датировка основана на сообщении Псевдо-Аврелия Виктора, который в своей
+                                «Эпитоме» пишет, что на момент смерти Гаю было примерно сорок семь лет.
+                            </p>
+                        </a>
+
+
+                    </div>
+
+                    <img src="./public/Rectangle 31 (1).png" alt="guy" class="guy" style="margin: 40px 0px 0px 0px;">
+
+                    <div class="info-container">
+                        <span class="tag yellow" style="background-color: rgb(105, 233, 105);">ФИНАНСЫ</span>
+
+                        <span class="date">29 сентября 2020 в 10:58</span>
+
+                        <div class="statistic">
+                            <span class="stat heart"
+                                onclick="makeLike(this.parentElement.parentElement.parentElement.getAttribute('data-news-id'))">
+                                <img src="./public/Vector (3).png" alt="heart"> 1,5 тыс
+                            </span>
+                            <span class="stat">
+                                <img src="./public/Group.png" alt="comments"> 11,5 тыс
+                            </span>
+                        </div>
+                    </div>
+                    <a class="link" href="#">
+                        <h2 class="title">
+                            Мининформ приостанавливает статус СМИ для TUT.BY на три месяца с 1 октября
+                        </h2>
+                        <p class="text">
+                            Приказом министра информации Игоря Луцкого от 29 сентября, который получила редакция,
+                            для
+                            TUT.BY приостановлена возможность использовать с 1 октября 2020 года статус сетевого
+                            издания.
+                        </p>
+                    </a>
+                </div>
+
+                <div id="hot-container" class="hot-container">
+                    <h3 class="hot-title">Горячее</h3>
+
+                    <div id="trnds-container">
+                        <div class="small-news-container" style="display: none;">
+                            <div class="hot-card">
+                                <a href="#" class="hot-link">
+                                    <img src="./public/Rectangle 32.png" alt="yoga" class="hot-img">
+                                </a>
+
+                                <div class="tag blue">СПОРТ</div>
+
+                                <a href="#" class="hot-header">
+                                    <h4>Проглотившая слона змея стала классикой за 2000 лет до «Маленького принца».</h4>
+                                </a>
+
+                                <div class="statistic">
+                                    <span class="stat">
+                                        <img src="./public/Vector (3).png" alt="heart"> 1,5 тыс
+                                    </span>
+                                    <span class="stat">
+                                        <img src="./public/Group.png" alt="comments"> 11,5 тыс
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="hot-card">
+                        <a href="#" class="hot-link">
+                            <img src="./public/Rectangle 32 (1).png" alt="finance" class="hot-img">
+                        </a>
+
+                        <div class="tag green">ФИНАНСЫ</div>
+
+                        <a href="#" class="hot-header">
+                            <h4>Проглотившая слона змея стала классикой за 2000 лет до «Маленького принца».</h4>
+                        </a>
+
+                        <div class="statistic">
+                            <span class="stat">
+                                <img src="./public/Vector (3).png" alt="heart"> 1,5 тыс
+                            </span>
+                            <span class="stat">
+                                <img src="./public/Group.png" alt="comments"> 11,5 тыс
+                            </span>
+
+                        </div>
+                    </div>
+
+
+                    <div class="hot-card">
+                        <a href="#" class="hot-link">
+                            <img src="./public/Rectangle 32 (2).png" alt="finance" class="hot-img">
+                        </a>
+
+                        <div class="tag red">АФИША</div>
+
+                        <a href="#" class="hot-header">
+                            <h4>Проглотившая слона змея стала классикой за 2000 лет до «Маленького принца».</h4>
+                        </a>
+
+                        <div class="statistic">
+                            <span class="stat">
+                                <img src="./public/Vector (3).png" alt="heart"> 1,5 тыс
+                            </span>
+                            <span class="stat">
+                                <img src="./public/Group.png" alt="comments"> 11,5 тыс
+                            </span>
+
+                        </div>
+                    </div>
+
+
+                    <div id="" class="hot-card">
+                        <a href="#" class="hot-link">
+                            <img src="./public/Rectangle 32 (3).png" alt="finance" class="hot-img">
+                        </a>
+
+                        <div class="tag blue">СПОРТ</div>
+
+                        <a href="#" class="hot-header">
+                            <h4>Хоккейный клуб «Тампа-Бэй Лайтнинг» (на фото) второй раз в истории завоевал Кубок
+                                Стэнли, обыграв в финале «Даллас Старз»</h4>
+                        </a>
+
+                        <div class="statistic">
+                            <span class="stat">
+                                <img src="./public/Vector (3).png" alt="heart"> 1,5 тыс
+                            </span>
+                            <span class="stat">
+                                <img src="./public/Group.png" alt="comments"> 11,5 тыс
+                            </span>
+
+                        </div>
+                    </div>
+                </div>
+
+                <div id="last-state" class="last-news">
+                    <h3 class="last-title">Последние новости</h3>
+
+                    <div id="last-state" class="last-state"><span class="last-span">16:20</span> В Сети появился
+                        список,
+                        где в Минске устанавливают видеокамеры для наблюдения за улицей</div>
+                    <div id="last-state" class="last-state"><span class="last-span">16:29</span> МИД Беларуси
+                        объявил об
+                        ответных санкциях в отношении стран Балтии</div>
+                    <div id="last-state" class="last-state"><span class="last-span">16:29</span> Индийский струнный
+                        барабан оказался вовсе не барабаном</div>
+                    <div id="last-state" class="last-state"><span class="last-span">16:20</span> Киевский депутат
+                        получил ранение во время чистки оружия</div>
+                    <div id="last-state" class="last-state"><span class="last-span">16:29</span> Российские
+                        декабристы
+                        послужили живым примером для грузинских</div>
+                    <div id="last-state" class="last-state"><span class="last-span">16:29</span> Отрицательный
+                        персонаж
+                        шекспировской комедии предлагает положительным освободить их рабов</div>
+                    <div id="last-state" class="last-state"><span class="last-span">16:20</span> Последний рассказ
+                        смертельно больного Тургенева был надиктован им на смеси французского с немецким и
+                        итальянским
+                    </div>
+                    <div id="last-state" class="last-state"><span class="last-span">16:29</span> Православный
+                        филолог
+                        вступил в компартию, когда та повернулась лицом к церкви</div>
+                    <div id="last-state" class="last-state"><span class="last-span">16:29</span> Будущий
+                        премьер-министр
+                        отсидел четыре месяца и шестнадцать дней за оскорбление президента</div>
+                </div>
+            </div>
+        </main>
+        <main id="addPage" style="display: none;">
+            <form action="#" method="post" class="add-news-form">
+                <div class="info-container">
+                    <span class="category">Категория: </span>
+                    <select name="tag">
+                        <option value="sport">Спорт</option>
+                        <option value="finance">Финансы</option>
+                        <option value="real estate">Недвижемость</option>
+                        <option value="movies">Афиша</option>
+                        <option value="shops">Магазины</option>
+                        <option value="job">Работа</option>
+                        <option value="TV">ТВ-Программа</option>
+                        <option value="mail">Почта</option>
+                        <option value="weather">Погода</option>
+                    </select>
+                </div>
+                <input type="text" placeholder="Текст заголовка" class="news-name" name="title">
+                <div class="image-container" id="image-container">
+                    <label for="file" id="file-label">
+                        <img src="./public/Rectangle 31 (2).png" alt="plus">
+                    </label>
+                    <input type="file" id="file" name="file" accept=".jpg, .jpeg, .png, .svg, .gif">
+                </div>
+                <input id="full-text" class="full-text" contentEditable="true" placeholder="Основной текст новости"
+                    size="50">
+                <div class="bttn">
+                    <button class="cancel" id="cancel">Отмена</button>
+                    <button class="confirm" id="confirm">Сохранить новость</button>
+                </div>
+            </form>
+        </main>
+
+        <main id="news-page" style="display: none;">
+            <div id="main-inners" class="main-inner">
+
+                <div class="statistics-container">
+                    <span class="stat">
+                        <img src="./public/Vector (3).png" alt="heart"> <span class="grey">1,5 тыс</span>
+                    </span>
+                    <span class="stat">
+                        <img src="./public/Group.png" alt="heart"> <span class="grey1">11,5 тыс</span>
+                    </span>
+                    <span class="stat">
+                        <img src="./public/Group 32.png" alt="heart">
+                    </span>
+                </div>
+
+                <div class="everything">
+                    <div class="info-container">
+                        <div class="tag green">ФИНАНСЫ</div>
+                        <span class="data">29 сентября 2020 в 10:58</span>
+                    </div>
+                    <h1 class="main-header">Мининформ приостанавливает статус СМИ для TUT.BY на три месяца
+                        с 1 октября
+                    </h1>
+                    <img class="macbook" src="./public/Rectangle 31 (1).png" alt="macbook">
+                    <div class="full-text">
+                        <p>
+                            По приказу министра, с 1 октября TUT.BY утратит статус СМИ.
+                            При этом мы по-прежнему будем работать как интернет-ресурс без статуса СМИ.
+                        </p>
+
+                        <p>
+                            Напомним, что регистрация интернет-ресурсов в качестве сетевых изданий в Беларуси носит
+                            добровольный характер. Статус СМИ дает некоторые преимущества, в частности возможность
+                            на законных основаниях присутствовать в порядке, определенном законодательством Республики
+                            Беларусь, в районах вооруженных конфликтов или чрезвычайных ситуаций, на массовых
+                            мероприятиях,
+                            в местах других общественно важных событий и передавать оттуда информацию.
+                            Однако TUT.BY был зарегистрирован как СМИ лишь в январе 2019 года, до этого — с момента
+                            основания
+                            в 2000 году — портал работал без этого статуса.
+                        </p>
+
+                        <p>
+                            По приказу министра, с 1 октября TUT.BY утратит статус СМИ.
+                            При этом мы по-прежнему будем работать как интернет-ресурс без статуса СМИ.
+                        </p>
+
+                        <p>
+                            Напомним, что регистрация интернет-ресурсов в качестве сетевых изданий в Беларуси носит
+                            добровольный характер. Статус СМИ дает некоторые преимущества, в частности возможность на
+                            законных основаниях присутствовать в порядке, определенном законодательством Республики
+                            Беларусь, в районах вооруженных конфликтов или чрезвычайных ситуаций, на массовых
+                            мероприятиях, в местах других общественно важных событий и передавать оттуда информацию.
+                            Однако TUT.BY был зарегистрирован как СМИ лишь в январе 2019 года, до этого — с момента
+                            основания в 2000 году — портал работал без этого статуса.
+                        </p>
+                    </div>
+
+                    <div class="comments-desc"><span class="count">Комментарии: </span>11,5 тыс</div>
+                    <hr>
+                    <div class="add-container">
+                        <img src="./public/Ellipse 5.png" alt="comment" class="avatar">
+                        <div class="your-comment">
+                            <input type="text" placeholder="Оставьте комментарий" class="place" size="77">
+                            <div class="bttn">
+                                <button class="cancel">Отмена</button>
+                                <button class="confirm">Оставьте комментарий</button>
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <div class="comment-template" style="display: none;">
+                        <div class="comment-containers">
+                            <img src="./public/Ellipse 5.png" alt="comment" class="avatar">
+                            <div>
+                                <span class="username">Я</span>
+                                <input class="comment-text" type="text">
+                                <span class="answer">Сохранить</span>
+
+                                <div class="user-comment" style="display: none;"></div>
+                                <span class="redact" style="display: none;">Редактировать</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="added-comments-container"></div>
+
+                    <div class="comments-example" style="display: none;">
+                        <div class="comment-container">
+                            <img src="./public/Ellipse 2.png" alt="user" class="user-avatar">
+                            <div class="user">
+                                <span class="username">Андрей Свиридов</span>
+                                <div class="user-comment">На Максима подписан уже месяца три, все пересмотрел -
+                                    много в чем не согласен с ним
+                                    но и много в чем разделяю его мнение.
+                                    Спасибо за работу.
+                                    Ваш канал лично меня заставляет задуматся и в тех моментах с которыми не
+                                    согласен
+                                    заставляет самому попитатся докопатся до истины.
+                                    А это саморазвитие уже. Лайк за постоянство !!! Лайк за оперативность !!!
+                                </div>
+                                <span class="answer">Ответить</span><br>
+                                <span class="open"><img src="./public/Rectangle 49.png" alt="arrow"
+                                        class="arrow">Показать все ответы</span>
+                                <span class="close"><img src="./public/Rectangle 47.png" alt="arrow"
+                                        class="arrow">Скрыть все ответы</span>
+
+                                <div class="replies">
+                                    <div class="comment-container">
+                                        <img src="./public/Ellipse 3.png" alt="user" class="user-avatar">
+                                        <div class="user">
+                                            <span class="username">Максим Давыдов</span>
+                                            <div class="user-comment">На Максима подписан уже месяца три, все
+                                                пересмотрел -
+                                                много в чем не согласен с ним но и много в чем разделяю его мнение.
+                                                Спасибо за работу.
+                                            </div>
+                                            <span class="answer">Ответить</span>
+                                        </div>
+                                    </div>
+                                    <div class="comment-container">
+                                        <img src="./public/Ellipse 5.png" alt="user" class="user-avatar">
+                                        <div class="user">
+                                            <span class="username">Я</span>
+                                            <div class="user-comment"><span class="max">@МаксимДавыдов</span> Очень
+                                                хорошо, что Вы признание право других людей на свою точку зрения. Это
+                                                такая редкость. Но это очень верная позиция.
+                                            </div>
+                                            <span class="redact">Редактировать</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="comment-container">
+                            <img src="./public/Ellipse 5.png" alt="user" class="subcomment-user-avatar">
+                            <div class="user">
+                                <span class="username">Андрей Свиридов</span>
+                                <div class="user-comment">На Максима подписан уже месяца три, все пересмотрел -
+                                    много в
+                                    чем не согласен с ним
+                                    но и много в чем разделяю его мнение.
+                                    Спасибо за работу.
+                                    Ваш канал лично меня заставляет задуматся и в тех моментах с которыми не
+                                    согласен
+                                    заставляет самому попитатся докопатся до истины.
+                                    А это саморазвитие уже. Лайк за постоянство !!! Лайк за оперативность !!!
+                                </div>
+                                <div class="options">
+                                    <span class="cancel2">Отменить</span>
+                                    <span class="save-changes">Сохранить изменения</span>
+                                </div>
+                                <span class="open"><img src="./public/Rectangle 49.png" alt="arrow"
+                                        class="arrow">Показать все
+                                    ответы</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="last-state-container" class="last-news">
+                    <h3 class="last-title">Последние новости</h3>
+
+                    <div class="last-state"><span class="last-span">16:20</span> В Сети появился список, где
+                        в
+                        Минске устанавливают видеокамеры для наблюдения за улицей</div>
+                    <div class="last-state"><span class="last-span">16:29</span> МИД Беларуси объявил об
+                        ответных санкциях в отношении стран Балтии</div>
+                    <div class="last-state"><span class="last-span">16:29</span> Индийский струнный барабан
+                        оказался вовсе не барабаном</div>
+                    <div class="last-state"><span class="last-span">16:20</span> Киевский депутат получил
+                        ранение во время чистки оружия</div>
+                    <div class="last-state"><span class="last-span">16:29</span> Российские декабристы
+                        послужили
+                        живым примером для грузинских</div>
+                    <div class="last-state"><span class="last-span">16:29</span> Отрицательный персонаж
+                        шекспировской комедии предлагает положительным освободить их рабов</div>
+                    <div class="last-state"><span class="last-span">16:20</span> Последний рассказ
+                        смертельно
+                        больного Тургенева был надиктован им на смеси французского с немецким и итальянским
+                    </div>
+                    <div class="last-state"><span class="last-span">16:29</span> Православный филолог
+                        вступил в
+                        компартию, когда та повернулась лицом к церкви</div>
+                    <div class="last-state"><span class="last-span">16:29</span> Будущий премьер-министр
+                        отсидел
+                        четыре месяца и шестнадцать дней за оскорбление президента</div>
+                </div>
+
+            </div>
+        </main>
+    </div>
+
+    <script src="src/index.js" type="module"></script>
+    <script src="src/header.js" type="module"></script>
+    <script src="src/answer.js" type="module"></script>
+
+</body>
+
+</html>

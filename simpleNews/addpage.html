@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add your state</title>
+    <link rel="stylesheet" href="./css/header.css">
+    <link rel="stylesheet" href="./css/common.css">
+    <link rel="stylesheet" href="./css/add.css">
+</head>
+
+<body>
+
+    <div class="wrap">
+        <header>
+            <div class="header-content">
+                <div class="nav">
+                    <img src="public/Group 1.png" alt="logo" class="logo">
+                    <a href="#">Новости</a>
+                    <a href="./page2.html">Финансы</a>
+                    <a href="#">Недвижемость</a>
+                    <a href="#">Спорт</a>
+                    <a href="#">Афиша</a>
+                    <a href="#">Магазины</a>
+                    <a href="#">Робота</a>
+                    <a href="#">ТВ-Программа</a>
+                    <a href="#">Почта</a>
+                    <a href="#">Погода</a>
+                </div>
+                <div class="Profile">
+                    <img src="public/magnifying-glass 1.png" alt="magnifying-glass">
+                    <img src="public/Ellipse 5.png" alt="profile">
+                    <img src="public/Group 36.png" alt="plus">
+                </div>
+            </div>
+        </header>
+
+
+        <main id="addPage">
+            <form action="#" method="post" class="full-news-container">
+                <div class="info-container">
+                    <span class="category">Категория: </span>
+                    <select name="header-choose">
+                        <option value="news">Новости</option>
+                        <option value="finances">Финансы</option>
+                        <option value="sport">Недвижемость</option>
+                        <option value="afish">Афиша</option>
+                        <option value="shops">Магазины</option>
+                        <option value="job">Работа</option>
+                        <option value="TV-program">ТВ-Программа</option>
+                        <option value="mail">Почта</option>
+                        <option value="weather">Погода</option>
+                    </select>
+                </div>
+                <input type="text" placeholder="Текст заголовка" class="news-name">
+                <div class="image-container">
+                    <img src="./public/Rectangle 31 (2).png" alt="plus">
+                </div>
+                <input class="full-text" contentEditable="true" placeholder="Основной текст новости" size="50">
+                <div class="bttn">
+                    <button class="cancel">Отмена</button>
+                    <button class="confirm">Сохранить новость</button>
+                </div>
+            </form>
+        </main>
+    </div>
+
+</body>
+
+</html>
