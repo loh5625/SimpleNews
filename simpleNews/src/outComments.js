@@ -13,6 +13,7 @@ export default function outComments(newsId) {
     console.log('outComments called with newsId:', newsId);
     if (!commentContainer) return;
 
+    // remove previously added nodes (both examples and dynamic ones)
     const addedComments = commentContainer.querySelectorAll('[data-added="true"]');
     addedComments.forEach(el => el.remove());
 
@@ -23,6 +24,8 @@ export default function outComments(newsId) {
         if (exampleCommentsParent) {
             exampleCommentsParent.querySelectorAll('.comment-container').forEach((exampleComment) => {
                 let copy = exampleComment.cloneNode(true);
+                // mark example clones as added so they will be removed on refresh as well
+                copy.setAttribute('data-added', 'true');
                 copy.style.display = 'flex';
 
                 let subCommentContainer = copy.querySelector('.replies');
@@ -70,13 +73,21 @@ export default function outComments(newsId) {
             subCommentContainer = document.createElement('div');
             subCommentContainer.className = 'replies';
             copy.appendChild(subCommentContainer);
+        } else {
+            // Important: clear any example replies that exist in the template clone
+            subCommentContainer.innerHTML = '';
         }
 
         (comment.subComments || []).forEach(sub => {
             if (!commentTemplateInner) return;
             let subCopy = commentTemplateInner.cloneNode(true);
+
+            // Remove any nested example replies inside the sub-template
+            const innerReplies = subCopy.querySelector('.replies');
+            if (innerReplies) innerReplies.remove();
+
             subCopy.style.display = 'block';
-            subCopy.setAttribute('data-added', 'true'); // *** ДОБАВЛЯЕМ АТРИБУТ ***
+            subCopy.setAttribute('data-added', 'true'); // mark dynamic subcomments too
             const subUsername = subCopy.querySelector('.username');
             const subUserComment = subCopy.querySelector('.user-comment');
             if (subUsername) subUsername.textContent = sub.username || '';
@@ -111,7 +122,17 @@ function answerHandler(newsId, commentId, commentNode) {
 
     const answerForm = answerTemplate.cloneNode(true);
     answerForm.style.display = 'block';
-    answerForm.setAttribute('data-added', 'true'); // *** ДОБАВЛЯЕМ АТРИБУТ ***
+    answerForm.setAttribute('data-added', 'true'); // mark form as added
+
+    // Clear example replies or example user-comment inside the cloned form
+    const exampleReplies = answerForm.querySelector('.replies');
+    if (exampleReplies) exampleReplies.innerHTML = '';
+
+    const exampleUserComment = answerForm.querySelector('.user-comment');
+    if (exampleUserComment) {
+        exampleUserComment.textContent = '';
+        exampleUserComment.style.display = 'none';
+    }
 
     const confirmBtn = answerForm.querySelector('.answer');
     const inputField = answerForm.querySelector('.comment-text');
